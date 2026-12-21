@@ -1,0 +1,453 @@
+/* =========================
+   CART PAGE
+========================= */
+
+.cart-page {
+    margin-top: 25px;
+    padding-bottom: 50px;
+}
+
+
+/* =========================
+   TOP STEPS
+========================= */
+
+.cart-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    padding: 20px;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cart-steps .active {
+    color: #ff3f6c;
+}
+
+
+/* =========================
+   CART HEADER
+========================= */
+
+.cart-header {
+    border: 1px solid #e0e0e0;
+    padding: 18px;
+    margin-bottom: 12px;
+    background-color: white;
+}
+
+.cart-header input,
+.check-col input {
+    width: 18px;
+    height: 18px;
+    accent-color: #ff3f6c;
+    cursor: pointer;
+}
+
+.cart-total {
+    color: #666;
+}
+
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.cart-product {
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 5px !important;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    background-color: white;
+}
+
+.check-col {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 5px;
+}
+
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+
+.cart-image {
+    width: 100%;
+    height: 280px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+}
+
+
+/* =========================
+   PRODUCT DETAILS
+========================= */
+
+.product-details {
+    padding-left: 10px;
+}
+
+.product-name {
+    font-size: 20px;
+    font-weight: 600;
+
+    color: #282c3f;
+
+    margin-bottom: 8px;
+}
+
+.product-description {
+    font-size: 15px;
+    color: #777;
+
+    margin-bottom: 15px;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+
+    color: #282c3f;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   SIZE / QUANTITY
+========================= */
+
+.product-options {
+    display: flex;
+    gap: 10px;
+}
+
+.option-btn {
+    border: 1px solid #ddd !important;
+
+    width: 130px;
+
+    text-align: left;
+
+    font-weight: 600;
+
+    background-color: #fff !important;
+}
+
+
+/* =========================
+   PRODUCT ACTIONS
+========================= */
+
+.cart-actions {
+    border-top: 1px solid #eee;
+
+    margin-top: 20px;
+    padding-top: 15px;
+
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 10px;
+}
+
+.cart-actions button {
+    border: 1px solid #ddd;
+
+    border-radius: 3px;
+
+    padding: 9px 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   RIGHT SIDE STICKY
+========================= */
+
+.cart-right-sticky {
+    position: sticky;
+
+    top: 95px;
+
+    height: fit-content;
+}
+
+
+/* =========================
+   OFFER BOX
+========================= */
+
+.offer-box {
+    border: 1px solid #ddd;
+
+    margin-bottom: 15px;
+
+    background-color: white;
+}
+
+.offer-box h4 {
+    text-align: center;
+
+    background-color: #f8e1f3;
+
+    padding: 15px;
+
+    margin: 0;
+
+    font-size: 16px;
+
+    font-weight: 600;
+}
+
+.offer-content {
+    padding: 18px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.offer-content p {
+    font-size: 14px;
+
+    margin: 0;
+
+    color: #555;
+}
+
+.offer-content button {
+    flex-shrink: 0;
+}
+
+.offer-box hr {
+    margin: 0 18px;
+}
+
+.offer-box > p {
+    padding: 15px 18px 5px;
+
+    margin: 0;
+
+    color: #555;
+}
+
+.offer-box > b {
+    display: block;
+
+    padding: 5px 18px 18px;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   COUPON / GIFT / POINTS
+========================= */
+
+.side-option {
+    border: 1px solid #ddd;
+
+    padding: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    background-color: white;
+
+    font-size: 15px;
+}
+
+.side-option .arrow {
+    margin-left: auto;
+
+    font-size: 22px;
+
+    color: #555;
+}
+
+
+/* =========================
+   BILLING
+========================= */
+
+.billing-title {
+    color: #777;
+
+    margin-top: 25px;
+    margin-bottom: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+.billing-box {
+    border: 1px solid #ddd;
+
+    padding: 20px;
+
+    background-color: white;
+}
+
+.billing-row {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 0;
+
+    font-size: 15px;
+
+    color: #555;
+}
+
+.billing-row b {
+    color: #282c3f;
+}
+
+.billing-row .free {
+    color: #03a685;
+}
+
+.billing-box hr {
+    margin: 10px 0;
+}
+
+.billing-row.final {
+    font-size: 18px;
+}
+
+.billing-row.final b {
+    color: #282c3f;
+}
+
+
+/* =========================
+   PLACE ORDER
+========================= */
+
+.place-order {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 13px;
+
+    background-color: #ff3f6c !important;
+
+    border: none !important;
+
+    border-radius: 3px !important;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+.place-order:hover {
+    background-color: #e73560 !important;
+}
+
+
+/* =========================
+   EMPTY CART
+========================= */
+
+.cart-page:has(.cart-product) {
+    min-height: 500px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+    .cart-right-sticky {
+        position: static;
+
+        margin-top: 25px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .cart-page {
+        margin-top: 10px;
+
+        padding: 10px;
+    }
+
+    .cart-steps {
+        font-size: 10px;
+
+        gap: 5px;
+
+        padding: 15px 5px;
+    }
+
+    .cart-product {
+        padding: 12px;
+    }
+
+    .cart-image {
+        height: 200px;
+    }
+
+    .product-name {
+        font-size: 16px;
+    }
+
+    .product-description {
+        font-size: 13px;
+    }
+
+    .product-price {
+        font-size: 16px;
+    }
+
+    .option-btn {
+        width: 100px;
+
+        font-size: 12px;
+    }
+
+    .cart-actions {
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+    .cart-actions button {
+        padding: 8px 12px;
+
+        font-size: 11px;
+    }
+
+}

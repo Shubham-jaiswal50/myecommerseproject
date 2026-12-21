@@ -1,0 +1,38 @@
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.product-card {
+    width: 18rem;
+    height: 200px;
+    text-align: left;
+}
+
+.product-card img {
+    height: 150px;
+    object-fit: contain;
+    padding: 10px;
+}
+.image-container {
+    position: relative;
+}
+
+.heart-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 30px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    cursor: pointer;
+
+    
+}
+.heart-icon.liked {
+     color: red; 
+     
+}
